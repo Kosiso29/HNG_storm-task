@@ -1,3 +1,4 @@
+import utils.session
 def details():
 	data = {
 		"first_name": "Ayodeji",
